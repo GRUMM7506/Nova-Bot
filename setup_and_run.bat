@@ -3,7 +3,7 @@ chcp 65001 >nul
 setlocal enabledelayedexpansion
 
 echo ===================================================
-echo      Установка и запуск Akbar's Nova Bot
+echo      Установка и запуск Nova Bot
 echo ===================================================
 echo.
 
